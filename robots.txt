@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cocofraise.github.io/sitemap.xml
